@@ -1,0 +1,19 @@
+{
+  "agreementRules": [
+    {
+      "ruleNumber": 8,
+      "title": " YOUR WARRANTY OF TITLE TO TRADE-IN",
+      "ruleDescription": " You agree to buy the vehicle described on page 1 of this document. This is not a credit document. If you obtain financing to purchase the vehicle, you will be required to sign documents which comply with applicable federal and state laws. If you obtain financing to purchase the vehicle, there will be a fee for filing the lien on the title. This fee may be paid to either the dealer or to the lending institution from whom you obtain financing"
+    },
+    {
+      "ruleNumber": 9,
+      "title": " AMOUNT DUE ON TRADE-IN",
+      "ruleDescription": "YOU UNDERSTAND THAT THE VEHICLE IS SOLD AS IS WITH ALL FAULTS AND THAT THERE ARE NO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE"
+    },
+     {
+      "ruleNumber": 10,
+      "title": " AMOUNT DUE ON TRADE-IN",
+      "ruleDescription": " If you refuse or fail to accept delivery of the purchased vehicle, we may keep your cash deposit as liquidated damages. If you had a trade-in, we may sell the trade-in and keep any part of the selling price which we need to reimburse us for losses which we incurred because you did not take delivery"
+    }
+  ]
+}

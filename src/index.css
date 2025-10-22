@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.table-header {
+  @apply border border-black bg-gray-200 px-3 py-2  text-sm font-bold;
+}
+
+.table-cell {
+  @apply border border-black px-3 py-2 text-sm;
+}
+
+.table-cell-last {
+  @apply border-x border-black px-3 py-2 text-sm text-end font-bold;
+}
+
+.table-cell-no-border {
+  @apply border-b border-black py-2 text-[10px] text-left font-normal;
+}

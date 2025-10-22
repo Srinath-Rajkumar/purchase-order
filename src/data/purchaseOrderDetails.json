@@ -1,0 +1,111 @@
+{
+  "poNumber": 825170,
+  "poData": "10/17/2025",
+  "senderName": " Amerit",
+  "fromAddress": {
+    "line1": "Evergreen Terrace",
+    "line2": "Fairburn",
+    "state": "Georgia",
+    "pincode": "30213"
+  },
+  "receiverName": "Amerit",
+  "toAddress": {
+    "line1": "Evergreen Terrace",
+    "line2": "Fairburn",
+    "state": "Georgia",
+    "pincode": "30213"
+  },
+
+  "productDetails": [
+    {
+      "productId": "Sedan",
+      "description": {
+        "modelName": "BMW Blazer EV 2026 PREMIUM XLT Model",
+        "paint": "BLue",
+        "engine": "Engine one"
+      },
+      "quantity": 2,
+      "unitPrice": 237001,
+      "year": 2026,
+      "deliveryAddress": {
+        "line1": "label 4",
+        "line2": "address, city",
+        "state": "state",
+        "pincode": "43784"
+      },
+      "expectedDeliveryDate": "Nov 1, 2025"
+    },
+    {
+      "productId": "Sedan",
+      "description": {
+        "modelName": "BMW 195",
+        "paint": "",
+        "engine": "Engine one"
+      },
+      "quantity": 1,
+      "unitPrice": 10006,
+      "year": 2025,
+      "deliveryAddress": {
+        "line1": "label 4",
+        "line2": "address, city",
+        "state": "state",
+        "pincode": "43784"
+      },
+      "expectedDeliveryDate": "Oct 17, 2025"
+    },
+    {
+      "productId": "Sedan",
+      "description": {
+        "modelName": " Cadillac Brightdrop 2024",
+        "paint": "",
+        "engine": ""
+      },
+      "quantity": 3,
+      "unitPrice": 15000,
+      "year": 2023,
+      "deliveryAddress": {
+        "line1": "label 4",
+        "line2": "address , city",
+        "state": "state",
+        "pincode": "43784"
+      },"expectedDeliveryDate": null
+    },
+    {
+      "productId": "Sedan",
+      "description": {
+        "modelName": "Blue Bird Blazer 2026",
+        "paint": "",
+        "engine": "Option 1"
+      },
+      "quantity": 1,
+      "unitPrice": 5866,
+      "year": 2026,
+      "deliveryAddress": {
+        "line1": "label 4",
+        "line2": "address, city",
+        "state": "state",
+        "pincode": "43784"
+      },
+      "expectedDeliveryDate": null
+    },
+    {
+      "productId": "Sedan",
+
+      "description": {
+        "modelName": "Audi RL 2025 Trim03",
+        "paint": "",
+        "engine": ""
+      },
+      "quantity": 4,
+      "unitPrice": 1236,
+      "year": 2021,
+      "deliveryAddress": {
+        "line1": "label 4",
+        "line2": "address, city",
+        "state": "state",
+        "pincode": "43784"
+      },
+      "expectedDeliveryDate": "Feb 17, 2025"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "companyName": "Pritchard Companies",
+  "logo": "/cmp_logo.png",
+  "address": {
+    "line1": "1 TeamQuest Way",
+    "line2": "Clear Lake",
+    "state": "Iowa",
+    "pincode": "50428"
+  }
+}
