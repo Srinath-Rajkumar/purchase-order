@@ -15,7 +15,7 @@ interface ProviderProps {
 interface AppData {
   company: CompanyData;
   purchaseOrder: PurchaseOrderForm;
-  aggrement:Agreement;
+  agreement:Agreement;
   agreementTradeIn:AgreementRuleTradeIn;
 }
 
@@ -25,7 +25,7 @@ export const DataContext: React.FC<ProviderProps> = ({ children }) => {
   const value = {
     company: companyData as CompanyData,
     purchaseOrder: purchaseOrderDetails as PurchaseOrderForm,
-    aggrement:purchaseAgreement as Agreement,
+    agreement:purchaseAgreement as Agreement,
     agreementTradeIn:purchaseAgreementTradeIn as AgreementRuleTradeIn,
   };
   return (

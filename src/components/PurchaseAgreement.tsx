@@ -1,7 +1,7 @@
 import { useData } from "../context/DataContext";
 
 function PurchaseAgreement() {
-  const { aggrement, agreementTradeIn } = useData();
+  const { agreement, agreementTradeIn } = useData();
 
   return (
     <>
@@ -9,7 +9,7 @@ function PurchaseAgreement() {
         <p>Purchase Agreement/Invoice</p>
       </div>
       <div className="text-[10px] flex mt-2.5 gap-3">
-        <div id="without-trade-in" className="max-w-6/12">
+        <div className="w-6/12">
           <div>
             <p>
               {" "}
@@ -18,7 +18,7 @@ function PurchaseAgreement() {
               18 years old), that you have read this contract, all pages, and
               agree to its terms, and that you have received a copy of it.
             </p>
-            {aggrement.agreementRules.map((rule, index) => (
+            {agreement.agreementRules.map((rule, index) => (
               <div key={index} className="mt-2.5">
                 <p className="font-bold pb-2.5">
                   {rule.ruleNumber}. {rule.title}
@@ -28,7 +28,7 @@ function PurchaseAgreement() {
             ))}
           </div>
         </div>
-        <div id="with-trade-in" className="max-w-6/12 border border-gray-400">
+        <div className="w-6/12 border border-gray-400">
           <div className="p-3">
             <p className="text-xs font-bold mb-2.5">IF YOU HAVE A TRADE-IN:</p>
             <p>

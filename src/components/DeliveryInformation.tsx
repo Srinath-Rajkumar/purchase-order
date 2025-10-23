@@ -7,10 +7,7 @@ function DeliveryInformation() {
       <div>
         <p className="text-sm font-bold">Delivery Information</p>
       </div>
-      <Divider
-        size="large"
-        style={{ borderTop: "2px solid black", marginTop: "0" }}
-      />
+      <Divider size="large" className="!border-t-2 !border-black/50 !mt-0" />
       {purchaseOrder.productDetails.map((product, index) => (
         <div className="text-xs font-bold" key={index}>
           <p>
@@ -37,8 +34,10 @@ function DeliveryInformation() {
                     : "-"}
                 </td>
                 <td className="table-cell-no-border border-r flex gap-1">
-                  <span className="font-bold">{product.deliveryAddress.line1}</span>-
-                  <span>{product.deliveryAddress.line2},</span>
+                  <span className="font-bold">
+                    {product.deliveryAddress.line1}
+                  </span>
+                  -<span>{product.deliveryAddress.line2},</span>
                   <span>{product.deliveryAddress.state},</span>
                   <span>{product.deliveryAddress.pincode}</span>
                 </td>

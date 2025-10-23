@@ -4,17 +4,19 @@ function Sign() {
   return (
     <>
       <div className="flex gap-2.5 mb-2.5">
-        <div id="dealer" className="min-w-6/12">
+        <div className="w-6/12">
           <p className="font-bold text-sm mb-2">Dealer Comments</p>
-          <div className="min-h-40 min-w-full border-2 border-gray-300"></div>
+          <div className="min-h-40 min-w-full border-2 border-gray-300">
+            
+          </div>
           <div>
             <Divider className="border-b !mb-0"></Divider>
             <p className="text-xs text-center">Salesperson Signature</p>
           </div>
         </div>
-        <div id="customer" className="min-w-6/12">
+        <div  className="w-6/12 ">
           <p className="font-bold text-sm mb-2">Customer Terms</p>
-          <div className="min-h-40 min-w-full border-2 border-gray-300 text-[10px] p-2.5 font-medium bg-blue-100">
+          <div className="min-h-40 min-w-full border-2 border-gray-300 text-[10px] p-2.5 font-medium bg-blue-100 overflow-hidden">
             <p>**Price inclusive xxxx terms</p>
             <p>* Late payment will accrue 11% daily interest</p>
             <p>* No cancellations once payment in full is received</p>

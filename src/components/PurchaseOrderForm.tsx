@@ -24,7 +24,7 @@ function PurchaseOrderForm() {
       <div className="w-full text-center mt-10">
         <Title> Purchase Order</Title>
       </div>
-      <Divider size="large" style={{ borderTop: "2px solid black" }} />
+      <Divider size="large" className="!border-t-2 !border-black" />
       <div className="flex w-full justify-between">
         <div>
           <Text className="block font-bold">Purchase Order Form :</Text>
